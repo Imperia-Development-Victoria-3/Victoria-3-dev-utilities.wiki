@@ -22,7 +22,7 @@ Remember, you will be working with the cloned repository located in your Victori
 
 - **Branching**: This is the practice of creating a new 'branch' in your repository to isolate your work. Our repository uses specific naming conventions for branches, detailed later in this guide.
 
-- **Pull Requests (PRs)**: After making changes in your branch, you request to merge them into another branch (usually the main branch) through a pull request. PRs undergo review before getting merged.
+- **Pull Requests (PRs)**: After making changes in your branch, you request to merge them into another branch (usually the Babylon-Core branch) through a pull request. PRs undergo review before getting merged.
 
 - **Commits**: These are individual changes you make to the files in your branch. Each commit should be a logical unit of work, and the commit message should clearly describe what the change does.
 
