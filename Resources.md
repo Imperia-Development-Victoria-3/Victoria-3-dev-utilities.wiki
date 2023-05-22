@@ -19,7 +19,7 @@
 ### Help
 [Official Victoria 3 Wiki Modding Section](https://vic3.paradoxwikis.com/Modding)
 
-**ChatGPT**: [chatgpt](https://chat.openai.com/)
+[ChatGPT](https://chat.openai.com/)
 
 ***
 
