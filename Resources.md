@@ -24,7 +24,7 @@
 ***
 
 ### [Github Repositories](https://github.com/orgs/Babylon-Development-Victoria-3/repositories)
-* [Victoria-3-dev-utilities](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities) is where we gather homemade tools and resources, and is the home of this wiki.
+* [Victoria-3-dev-utilities](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities) is where we gather homemade tools, scripts and resources, and is the home of this wiki.
 * [Victoria-3-dev](https://github.com/Babylon-Development-Victoria-3/Victoria-3-Dev) is place where we gather homemade features for the Babylon mod.
 * [External-mods](https://github.com/Babylon-Development-Victoria-3/External-mods) is where we gather other mods that will be incorporated into the Babylon mod.
 
