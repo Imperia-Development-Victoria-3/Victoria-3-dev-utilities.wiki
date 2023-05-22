@@ -30,7 +30,7 @@
 
 ***
 
-### Text Editors:
+### Text Editors
 [Sublime](https://www.sublimetext.com/download) _OR_ [Visual Studio Code](https://code.visualstudio.com/Download)
 
 **Differences:**
