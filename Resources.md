@@ -19,7 +19,7 @@
 ### Help
 [Official Victoria 3 Wiki Modding Section](https://vic3.paradoxwikis.com/Modding)
 
-**ChatGPT**: KIKKER CLARIFY
+**ChatGPT**: [chatgpt](https://chat.openai.com/)
 
 ***
 
@@ -40,7 +40,8 @@ Both comes with a great plugin-making community, with plugins made specifically 
 
 **Instructions:**
 * **Sublime**:
-* - HOW TO GET VIC3 SUBLIME PLUGINS?? KIKKER!!
+* - Follow the instructions on: https://github.com/FilipeJInacio/Victoria-3-Modding-Tool
+* - Be sure to edit the file paths in preferences -> package settings -> victoria 3 tools -> settings
 * **Visual Studio Code**:
 * - Go to the Extensions page when you've installed it, search for **CWTools** and install. 
 * - _Optionally_; search also for **Paradox Syntax Highlighting** and install that.
