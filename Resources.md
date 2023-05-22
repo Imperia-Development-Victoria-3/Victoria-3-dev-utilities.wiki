@@ -40,7 +40,7 @@ Both comes with a great plugin-making community, with plugins made specifically 
 
 **Instructions:**
 * **Sublime**:
-* - Follow the instructions on: https://github.com/FilipeJInacio/Victoria-3-Modding-Tool
+* - Follow the instructions on: https://github.com/dementive/Victoria3Tools
 * - Be sure to edit the file paths in preferences -> package settings -> victoria 3 tools -> settings
 * **Visual Studio Code**:
 * - Go to the Extensions page when you've installed it, search for **CWTools** and install. 
