@@ -1,4 +1,7 @@
 ## Resources
+### General
+[Babylon Mod Website](https://sites.google.com/view/babylon-development/victoria-3)
+
 ### Discord Servers
 [Babylon Roleplay Discord Server](https://discord.gg/JqQenetWAy) 
 * _Note_: You can find a great deal of feedback in here, some of it more useful than other.
