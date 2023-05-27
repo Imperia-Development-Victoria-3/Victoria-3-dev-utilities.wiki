@@ -1,0 +1,17 @@
+# Welcome
+This is a small wiki where new users can familiarize themselves with how to get started with modding, how to assist with the Babylon project, and how to work with the other modders connected to the project.
+
+## [Index](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Index)
+Where you are, and which should include links to every other wiki page we make from here on.
+
+## [Old Home Page](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Home)
+Our first page. Probably redundant, but will be included for completions sake.
+
+## [Github](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Github)
+Stuff relating to the use of Github. Contains how-to's and standards.
+
+## Code Guidelines
+*MIA*
+
+## [Resources](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Resources)
+Contains links to various resources. Discord servers, Steam pages, Editor links and more...
