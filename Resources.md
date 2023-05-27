@@ -31,7 +31,7 @@
 * [Victoria-3-dev](https://github.com/Babylon-Development-Victoria-3/Victoria-3-Dev) is place where we gather homemade features for the Babylon mod.
 * [External-mods](https://github.com/Babylon-Development-Victoria-3/External-mods) is where we gather other mods that will be incorporated into the Babylon mod.
 
-For more information on how we use Github, [see this](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Github)
+For more information on how we use Github, [see this.](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Github)
 ***
 
 ### Text Editors
