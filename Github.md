@@ -35,7 +35,7 @@ We have two main repositories:
 
 2. **Victoria-External**: We use this repository to gather external mods and make them compatible.
     - `External-<mod>`, a separate branch for external mods we (want to) integrate.
-    – `Mod-main`, a working version which we actually work on to solve mod contradictions.
+    - `Mod-main`, a working version which we actually work on to solve mod contradictions.
 
 ## Making Your Own Changes
 
