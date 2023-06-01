@@ -28,14 +28,14 @@ We have two main repositories:
 
 1. **Victoria-3-Dev**: We use this repository to develop our own changes to the game.
     - `Babylon-Core`, all our custom features implemented. No External mods.
-    - `Main`, a working version of our mod which combines all the external mods and our own features. **No actual work should be done here.**
     - `<Weekday>`, a branch for a specific session on a specific weekday.
-    - `Vanilla`, a branch which tracks vanilla changes. All except graphics objects and soundfiles. *Requires special handling.**
     - `Babylon-<feature>`, a branch for (internal) individual features which are not ready yet. **This is your main workzone.**
 
 2. **Victoria-External**: We use this repository to gather external mods and make them compatible.
     - `External-<mod>`, a separate branch for external mods we (want to) integrate.
     - `Mod-main`, a working version which we actually work on to solve mod contradictions.
+    - `Vanilla`, a branch which tracks vanilla changes. All except graphics objects and soundfiles. *Requires special handling.**
+    - `Main`, a working version of our mod which combines all the external mods and our own features. **No actual work should be done here.**
 
 ## Making Your Own Changes
 
