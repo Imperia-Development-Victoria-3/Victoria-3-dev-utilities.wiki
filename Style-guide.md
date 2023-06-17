@@ -12,7 +12,7 @@ If you're creating a new file, name it `babylon_newfile.yml` and if you're addin
 
 ## Indentation
 
-Paradox script uses a javascript-like language, therefore we adopt one of the style formats
+Paradox script uses a javascript-like language, therefore we adopt one of the style formats. The indentations has very few rules though:
 
 ```
 every opening = {
