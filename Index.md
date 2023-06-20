@@ -12,8 +12,8 @@ Our first page. Probably redundant, but will be included for completions sake.
 ## [Github](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Github)
 Stuff relating to the use of Github. Contains how-to's and standards.
 
-## Code Guidelines
-*MIA*
+## [Code Guidelines](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Style-guide)
+Basic code guidelines for modding in Babylon.
 
 ## [Resources](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Resources)
 Contains links to various resources. Discord servers, Steam pages, Editor links and more...
