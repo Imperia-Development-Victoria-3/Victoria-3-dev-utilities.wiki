@@ -1,87 +1,98 @@
-# Victoria 3 Mod Bug Reporting Guide
-
-## Introduction
-
-Thank you for your interest in our Victoria 3 mod! In order to make this mod better, we rely on your feedback and bug reports. Below is a guide outlining how to report different types of bugs effectively. Your contribution will help us improve the game for everyone.
-
-## Table of Contents
-
-1. [How to Report a General Bug](#how-to-report-a-general-bug)
-2. [How to Report an Event/Journal Entry/Decision Bug](#how-to-report-an-eventjournal-entrydecision-bug)
-3. [How to Report a Crash](#how-to-report-a-crash)
+Absolutely, using larger titles and icons can make the information easier to digest. Here's a revised version of the guide with your suggestions.
 
 ---
 
-<a name="how-to-report-a-general-bug"></a>
-### How to Report a General Bug
+# 🎮 Victoria 3 Mod Bug Reporting Guide
 
-To report a general bug, please create a new discussion thread on our Discord channel. Include the following:
+---
 
-1. **Situation**: Briefly describe the situation where the bug occurred. Include details like which part of the game you were in, what you were trying to do, etc.
-2. **Picture**: If possible, include a screenshot to better explain the issue.
+## 🌟 Introduction
 
-#### Discord Thread Template
+Thank you for diving into our Victoria 3 mod! Your feedback is essential for fine-tuning the game experience. This guide simplifies how to report different types of bugs.
+
+---
+
+## 📚 Table of Contents
+
+1. [🐞 General Bug Reporting](#-general-bug-reporting)
+2. [📜 Event/Journal Entry/Decision Bug](#-eventjournal-entrydecision-bug)
+3. [💥 Crash Bug Reporting](#-crash-bug-reporting)
+
+---
+
+## 🐞 General Bug Reporting
+
+#### 🎯 What to Include:
+
+1. **🌍 Situation**: Briefly describe the game setting where the bug occurred.
+2. **📸 Picture**: Attach a screenshot to clarify your point, if possible.
+
+#### 📝 Discord Thread Template:
 
 ```
-#### General Bug Report
+🐞 **General Bug Report**
 
-- **Situation**: 
+- 🌍 **Situation**: 
   (Your description here)
   
-- **Picture**: 
+- 📸 **Picture**: 
   (Include screenshot if possible)
 ```
 
-[Back to Table of Contents](#table-of-contents)
+[🔝 Back to Table of Contents](#-table-of-contents)
 
 ---
 
-<a name="how-to-report-an-eventjournal-entrydecision-bug"></a>
-### How to Report an Event/Journal Entry/Decision Bug
+## 📜 Event/Journal Entry/Decision Bug
 
-To report a bug related to an event, journal entry, or decision, create a new discussion thread on our Discord channel. Include the following:
+#### 🎯 What to Include:
 
-1. **Event Name and Choice**: Specify the name of the event, journal entry, or decision where the bug occurred.
-2. **Choice Made**: If applicable, mention the choice you made that led to the bug.
+1. **📋 Event Name & Choice**: Detail the event or decision that led to the bug.
+2. **🔘 Choice Made**: Describe the option you selected, if applicable.
 
-#### Discord Thread Template
+#### 📝 Discord Thread Template:
 
 ```
-#### Event/Journal Entry/Decision Bug Report
+📜 **Event/Journal Entry/Decision Bug Report**
 
-- **Event Name**: 
+- 📋 **Event Name**: 
   (Name of the event/journal entry/decision)
   
-- **Choice Made**: 
+- 🔘 **Choice Made**: 
   (Choice you made)
 ```
 
-[Back to Table of Contents](#table-of-contents)
+[🔝 Back to Table of Contents](#-table-of-contents)
 
 ---
 
-<a name="how-to-report-a-crash"></a>
-### How to Report a Crash
+## 💥 Crash Bug Reporting
 
-To report a crash, do the following:
+#### 🎯 What to Include:
 
-1. **Save File**: Upload your save file in our [Discord Save Upload Channel](https://discord.com/channels/841870219659706369/997714597471588443).
-2. **Error Logs**: Attach the error logs in your Discord bug report thread.
-3. **Description**: Describe the actions you took leading up to the crash.
+1. **💾 Save File**: Upload the save file in our [Discord Save Channel](https://discord.com/channels/841870219659706369/997714597471588443).
+2. **📋 Error Logs**: Attach any error logs to your Discord thread.
+3. **🔍 Description**: Elaborate on the actions leading up to the crash.
 
-#### Discord Thread Template
+#### 📝 Discord Thread Template:
 
 ```
-#### Crash Bug Report
+💥 **Crash Bug Report**
 
-- **Save File**: 
-  (Uploaded in [Discord Save Upload Channel](https://discord.com/channels/841870219659706369/997714597471588443))
+- 💾 **Save File**: 
+  (Uploaded in [Discord Save Channel](https://discord.com/channels/841870219659706369/997714597471588443))
   
-- **Error Logs**: 
+- 📋 **Error Logs**: 
   (Attach error logs here)
   
-- **Description**: 
+- 🔍 **Description**: 
   (Your description here)
 ```
 
-[Back to Table of Contents](#table-of-contents)
+[🔝 Back to Table of Contents](#-table-of-contents)
+
+---
+
+By adhering to these guidelines, you're greatly aiding us in identifying and fixing issues. Your support is invaluable—thank you!
+
+For further inquiries or clarifications, feel free to reach out.
