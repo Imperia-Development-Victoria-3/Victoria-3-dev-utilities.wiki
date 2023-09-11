@@ -85,9 +85,3 @@ To report a crash, do the following:
 ```
 
 [Back to Table of Contents](#table-of-contents)
-
----
-
-By following these guidelines, you'll greatly assist us in diagnosing and fixing issues. Thank you for your support and collaboration!
-
-Feel free to reach out if you have any further questions or require clarification on how to report bugs.
