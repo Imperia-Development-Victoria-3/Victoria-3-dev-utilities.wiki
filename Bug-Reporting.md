@@ -1,7 +1,3 @@
-Absolutely, using larger titles and icons can make the information easier to digest. Here's a revised version of the guide with your suggestions.
-
----
-
 # 🎮 Victoria 3 Mod Bug Reporting Guide
 
 ---
@@ -92,7 +88,5 @@ Thank you for diving into our Victoria 3 mod! Your feedback is essential for fin
 [🔝 Back to Table of Contents](#-table-of-contents)
 
 ---
-
-By adhering to these guidelines, you're greatly aiding us in identifying and fixing issues. Your support is invaluable—thank you!
 
 For further inquiries or clarifications, feel free to reach out.
