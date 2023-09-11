@@ -6,9 +6,9 @@ Thank you for your interest in our Victoria 3 mod! Your feedback and bug reports
 
 ## 📌 Pinboard
 
-- 🐞 [General Bug Reporting](#🐞-general-bug-reporting)
-- 📜 [Event/Journal Entry/Decision Bug](#📜-eventjournal-entrydecision-bug)
-- 💥 [Crash Bug Reporting](#💥-crash-bug-reporting)
+- 🐞 [General Bug Reporting](###🐞-general-bug-reporting)
+- 📜 [Event/Journal Entry/Decision Bug](###📜-eventjournal-entrydecision-bug)
+- 💥 [Crash Bug Reporting](###💥-crash-bug-reporting)
 
 ---
 
