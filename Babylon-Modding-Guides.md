@@ -1,1 +1,1 @@
-Anatomy of an Event
+[Anatomy of an Event](https://github.com/Babylon-Development-Victoria-3/Victoria-3-dev-utilities/wiki/Anatomy-of-an-Event)
