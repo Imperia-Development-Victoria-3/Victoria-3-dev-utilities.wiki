@@ -18,7 +18,7 @@ Remember, you will be working with the cloned repository located in your Victori
 
 - **Branching**: This is the practice of creating a new 'branch' in your repository to isolate your work. Our repository uses specific naming conventions for branches, detailed later in this guide.
 
-- **Pull Requests (PRs)**: After making changes in your branch, you request to merge them into another branch (usually the Babylon-Core branch) through a pull request. PRs undergo review before getting merged.
+- **Pull Requests (PRs)**: After making changes in your branch, you request to merge them into another branch (usually the Imperia-Core branch) through a pull request. PRs undergo review before getting merged.
 
 - **Commits**: These are individual changes you make to the files in your branch. Each commit should be a logical unit of work, and the commit message should clearly describe what the change does.
 
@@ -27,9 +27,9 @@ Remember, you will be working with the cloned repository located in your Victori
 We have two main repositories:
 
 1. **Victoria-3-Dev**: We use this repository to develop our own changes to the game.
-    - `Babylon-Core`, all our custom features implemented. No External mods.
+    - `Imperia-Core`, all our custom features implemented. No External mods.
     - `<Weekday>`, a branch for a specific session on a specific weekday.
-    - `Babylon-<feature>`, a branch for (internal) individual features which are not ready yet. **This is your main workzone.**
+    - `Imperia-<feature>`, a branch for (internal) individual features which are not ready yet. **This is your main workzone.**
 
 2. **Victoria-External**: We use this repository to gather external mods and make them compatible.
     - `External-<mod>`, a separate branch for external mods we (want to) integrate.
